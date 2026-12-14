@@ -1,1 +1,1 @@
-rootProject.name = "SkipoKMP"
+rootProject.name = "skipo-kmp"
